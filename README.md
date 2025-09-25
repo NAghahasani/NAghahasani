@@ -14,7 +14,10 @@ I mainly work with **Python**, **HTML**, and **CSS**, and I love exploring new t
 [📧 Email](mailto:narjesaghahasani@gmail.com)
 
 ## 🔗 Projects
-> My projects are always evolving. Links will be added soon! 🚀
+https://github.com/NAghahasani/Connect4-game-implementation.git
+https://github.com/NAghahasani/SAT-SOLVER-CSP.git
+https://github.com/NAghahasani/Solving-the-TSP-problem-using-a-Genetic-Algorithm.git
+https://github.com/NAghahasani/pacman-implementation.git
 
 > "Coding is about creating small worlds with logic and creativity" 💻
 
