@@ -14,6 +14,8 @@ I mainly work with **Python**, **HTML**, and **CSS**, and I love exploring new t
 [📧 Email](mailto:narjesaghahasani@gmail.com)
 
 ## 🔗 Projects
+https://github.com/NAghahasani/profile
+
 https://github.com/NAghahasani/Connect4-game-implementation.git
 
 https://github.com/NAghahasani/SAT-SOLVER-CSP.git
