@@ -17,4 +17,4 @@ My main interests lie in **Machine Learning** and **Algorithms**. I use this spa
 ### Contact
 
 - **Email:** [narjesaghahasani@gmail.com](mailto:narjesaghahasani@gmail.com)
-- **LinkedIn:** [Narjes Aghahasani](www.linkedin.com/in/narjes-aghahasani) 
+- **LinkedIn:** [www.linkedin.com/in/narjes-aghahasani](www.linkedin.com/in/narjes-aghahasani) 
