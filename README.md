@@ -1,6 +1,6 @@
 # Hi, I'm Narjes Aghahasani 👋
 
-**M.Sc. Student in Artificial Intelligence at University of Tehran | B.Sc. in Computer Science (Amirkabir University of Technology (Tehran Polytechnic))**
+**M.Sc. Student in Artificial Intelligence at University of Tehran | B.Sc. in Computer Science (AUT(Tehran Polytechnic))**
 
 My work focuses on Machine Learning, algorithmic foundations, and software engineering—bridging mathematical theory with clean, practical implementations.
 
