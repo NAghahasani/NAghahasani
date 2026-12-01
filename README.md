@@ -1,20 +1,25 @@
-### Hi, I'm Narjes Aghahasani
+# Hi, I'm Narjes Aghahasani 👋
 
-I'm an M.Sc. student in **Artificial Intelligence** at the **University of Tehran**, and I hold a B.Sc. in **Computer Science** from **Amirkabir University of Technology (Tehran Polytechnic)**.
+Computer Science undergraduate at **Amirkabir University of Technology (Tehran Polytechnic)** focusing on **Machine Learning, Algorithms, and Software Engineering**.
 
-My main interests lie in **Machine Learning** and **Algorithms**. I use this space to share my academic projects, implementations, and coursework.
-
----
-
-### Skills & Tools
-
-- **Languages:** Python, C, C++, R, MATLAB, HTML/CSS
-- **Data & ML:** NumPy, Pandas, Matplotlib
-- **Tools & Environment:** Git, Jupyter Notebook, Docker, VS Code, Linux
+I enjoy bridging mathematical foundations with clean, practical implementations and maintainable software systems.
 
 ---
 
-### Contact
+### 🔍 Focus Areas
+- **Machine Learning & Data Science:** Supervised/unsupervised learning, model evaluation, time series forecasting, and end-to-end ML pipelines.
+- **Algorithms & Scientific Computing:** Implementing core algorithms from scratch (spectral clustering, numerical linear algebra, classical AI search).
+- **Backend & Software Engineering:** Designing RESTful APIs, clean modular architectures, and backend services with Python & FastAPI.
 
-- **Email:** [narjesaghahasani@gmail.com](mailto:narjesaghahasani@gmail.com)
-- **LinkedIn:** [https://www.linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani) 
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Python, R
+- **ML & Data Science:** NumPy, Pandas, Scikit-Learn, SciPy, Matplotlib, Jupyter
+- **Backend & Tools:** FastAPI, REST APIs, Git, GitHub, LaTeX
+
+---
+
+### 📫 Connect with Me
+- **Email:** narjesaghahasani@gmail.com
+- **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
