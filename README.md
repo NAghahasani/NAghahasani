@@ -1,25 +1,19 @@
 # Hi, I'm Narjes Aghahasani 👋
 
-Computer Science undergraduate at **Amirkabir University of Technology (Tehran Polytechnic)** focusing on **Machine Learning, Algorithms, and Software Engineering**.
+**M.Sc. Student in Artificial Intelligence at University of Tehran | B.Sc. in Computer Science (AUT)**
 
-I enjoy bridging mathematical foundations with clean, practical implementations and maintainable software systems.
+My work focuses on Machine Learning, algorithmic foundations, and software engineering—bridging mathematical theory with clean, practical implementations.
 
----
+### Interests
+- **Machine Learning:** Supervised and unsupervised learning, model evaluation, and time series forecasting.
+- **Algorithms & Scientific Computing:** Numerical linear algebra, spectral methods, and classical AI search.
+- **Software Engineering:** Backend development, RESTful API design, and modular system architecture.
 
-### 🔍 Focus Areas
-- **Machine Learning & Data Science:** Supervised/unsupervised learning, model evaluation, time series forecasting, and end-to-end ML pipelines.
-- **Algorithms & Scientific Computing:** Implementing core algorithms from scratch (spectral clustering, numerical linear algebra, classical AI search).
-- **Backend & Software Engineering:** Designing RESTful APIs, clean modular architectures, and backend services with Python & FastAPI.
-
----
-
-### 🛠️ Tech Stack
+### Technical Skills
 - **Languages:** Python, R
-- **ML & Data Science:** NumPy, Pandas, Scikit-Learn, SciPy, Matplotlib, Jupyter
-- **Backend & Tools:** FastAPI, REST APIs, Git, GitHub, LaTeX
+- **ML & Scientific Computing:** NumPy, Pandas, Scikit-Learn, SciPy, Matplotlib, Jupyter
+- **Backend & Tools:** FastAPI, Git, GitHub, LaTeX
 
----
-
-### 📫 Connect with Me
+### Contact
 - **Email:** narjesaghahasani@gmail.com
 - **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
