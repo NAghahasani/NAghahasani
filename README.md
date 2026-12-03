@@ -17,3 +17,4 @@ My work focuses on Machine Learning, algorithmic foundations, and software engin
 ### Contact
 - **Email:** narjesaghahasani@gmail.com
 - **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
+📄 **[View / Download My CV](./CV.pdf)**
