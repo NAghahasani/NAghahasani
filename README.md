@@ -1,21 +1,23 @@
-# Hi, I'm Narjes Aghahasani 👋
+### Hi, I'm Narjes Aghahasani 👋
 
-**M.Sc. Student in Artificial Intelligence at University of Tehran | B.Sc. in Computer Science (AUT(Tehran Polytechnic))**
+**M.Sc. Student in Artificial Intelligence** at the University of Tehran  
+**B.Sc. in Computer Science** from Amirkabir University of Technology (Tehran Polytechnic)
 
-My work focuses on Machine Learning, algorithmic foundations, and software engineering—bridging mathematical theory with clean, practical implementations.
+My work focuses on **Machine Learning**, **Image Processing**, and **numerical/statistical modeling**—bridging mathematical foundations with clean, practical implementations, complemented by hands-on experience in backend engineering.
 
-### Interests
-- **Machine Learning:** Supervised and unsupervised learning, model evaluation, and time series forecasting.
-- **Algorithms & Scientific Computing:** Numerical linear algebra, spectral methods, and classical AI search.
-- **Software Engineering:** Backend development, RESTful API design, and modular system architecture.
+---
+
+### Research & Technical Interests
+- **Machine Learning & Data Science:** Supervised learning, model evaluation, and statistical time series forecasting.
+- **Image Processing & Numerical Computing:** Spectral segmentation, numerical linear algebra, and AI optimization (CSP, Genetic Algorithms).
+- **Backend & Software Engineering:** RESTful API design, layered system architecture, and containerized services.
 
 ### Technical Skills
-- **Languages:** Python,C++, MATLAB, R
-- **ML & Scientific Computing:** NumPy, Pandas, Scikit-Learn, SciPy, Matplotlib, Jupyter
-- **Backend & Tools:** FastAPI, Git, GitHub, LaTeX
+- **Languages:** Python, C++, MATLAB, R, SQL
+- **AI, ML & Data Science:** PyTorch, NumPy, Pandas, Scikit-learn, XGBoost, LightGBM, Matplotlib, Jupyter
+- **Backend & Tools:** FastAPI, SQLAlchemy, Alembic, PostgreSQL, Docker, Poetry, Git, GitHub, LaTeX
 
-### Contact
-- **Email:** narjesaghahasani@gmail.com
+### Contact & Links
+- **Email:** [narjesaghahasani@gmail.com](mailto:narjesaghahasani@gmail.com)
 - **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
-
--📄 **[View / Download My CV](./CV.pdf)**
+- **CV:** 📄 [View / Download My CV](./narjes_aghahasani_cv.pdf)
