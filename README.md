@@ -20,4 +20,4 @@ My work focuses on **Machine Learning**, **Image Processing**, and **numerical/s
 ### Contact & Links
 - **Email:** [narjesaghahasani@gmail.com](mailto:narjesaghahasani@gmail.com)
 - **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
-- **CV:** 📄 [View / Download My CV](./narjes_aghahasani_cv.pdf)
+- **CV:** 📄 [View / Download My CV](./CV.pdf)
