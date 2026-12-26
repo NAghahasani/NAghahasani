@@ -18,4 +18,4 @@ My work focuses on Machine Learning, Data-Centric AI, and numerical/statistical 
 #### Contact & Links
 - **Email:** narjesaghahasani@gmail.com
 - **LinkedIn:** [linkedin.com/in/narjes-aghahasani](https://www.linkedin.com/in/narjes-aghahasani)
-- **CV:** [📄 View / Download My CV](#)
+- **CV:** [📄 View / Download My CV](./Narjes_Aghahasani_CV.pdf)
