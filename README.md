@@ -3,11 +3,11 @@
 **M.Sc. Student in Artificial Intelligence** — University of Tehran  
 **B.Sc. in Computer Science** — Amirkabir University of Technology (Tehran Polytechnic)
 
-My work focuses on Machine Learning, Data-Centric AI, and numerical/statistical modeling—bridging mathematical foundations with clean, reproducible implementations, complemented by hands-on experience in backend engineering.
+My work focuses on Machine Learning and numerical/statistical modeling—bridging mathematical foundations with clean, reproducible implementations, complemented by hands-on experience in backend engineering.
 
 #### Research & Technical Interests
-- **Machine Learning & Data-Centric AI:** Model robustness under data corruption, probabilistic modeling, recommender systems, and statistical time series forecasting.
-- **Image Processing & Numerical Computing:** Spectral image segmentation, numerical linear algebra, and from-scratch algorithmic implementations.
+- **Machine Learning & AI:** Natural Language Processing, Multimodal Learning, probabilistic modeling, model robustness under data corruption, and statistical time series forecasting.
+- **Computer Vision & Numerical Computing:** Spectral image segmentation, numerical linear algebra, and from-scratch algorithmic implementations.
 - **Backend & Software Engineering:** RESTful API design, layered system architecture, and containerized services.
 
 #### Technical Skills
